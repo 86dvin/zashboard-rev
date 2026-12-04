@@ -3,7 +3,9 @@
 > [!NOTE]
 > This is a maintained fork of [Zephyruso/zashboard](https://github.com/Zephyruso/zashboard), which was archived in November 2026.
 > All credit for the original work belongs to [Zephyruso](https://github.com/Zephyruso).
+> Scope: mihomo (Clash API) cores only, continuing upstream's decision to drop sing-box support. This fork follows the mainline — bug fixes and new core features, no sing-box restoration.
 > 本仓库是 [Zephyruso/zashboard](https://github.com/Zephyruso/zashboard)（2026 年 11 月归档）的延续维护 fork，感谢原作者 Zephyruso 的开源贡献。
+> 定位：忠实延续上游主线，仅支持 mihomo（Clash API）内核，维持上游移除 sing-box 支持的决定，专注修复 bug 与跟进核心新特性。
 
 <p align="center">
   <img src="./readme/pc.png" height="300">
