@@ -1,5 +1,10 @@
 # zashboard
 
+> [!NOTE]
+> This is a maintained fork of [Zephyruso/zashboard](https://github.com/Zephyruso/zashboard), which was archived in November 2026.
+> All credit for the original work belongs to [Zephyruso](https://github.com/Zephyruso).
+> 本仓库是 [Zephyruso/zashboard](https://github.com/Zephyruso/zashboard)（2026 年 11 月归档）的延续维护 fork，感谢原作者 Zephyruso 的开源贡献。
+
 <p align="center">
   <img src="./readme/pc.png" height="300">
   <img src="./readme/mobile.png" height="300">
@@ -16,8 +21,9 @@ Browser support
 
 ## **Online**
 
-即将下线
-Going offline soon
+- [GitHub Pages](https://86dvin.github.io/zashboard-rev/)
+
+自定义域名 / CDN（Cloudflare 以 GitHub Pages 为源站）方案见 [docs/online-deployment.md](./docs/online-deployment.md)。
 
 ## **Download**
 
@@ -29,30 +35,30 @@ You can download the zashboard files here:
 
 release:
 
-- [dist.zip (7.81 MB)](https://github.com/Zephyruso/zashboard/releases/latest/download/dist.zip) – Includes better font-loading experience.
-- [dist-no-fonts.zip (1.44 MB)](https://github.com/Zephyruso/zashboard/releases/latest/download/dist-no-fonts.zip) – No fonts included, uses system fonts only.
-- [dist-cdn-fonts.zip (1.44 MB)](https://github.com/Zephyruso/zashboard/releases/latest/download/dist-cdn-fonts.zip) – Fonts loaded from unpkg.com, If you have trouble connecting to unpkg.com, **you may experience slow page loading**.
-- [dist-firasans-only.zip (1.67 MB)](https://github.com/Zephyruso/zashboard/releases/latest/download/dist-firasans-only.zip) – Only with FiraSans Font
-- [dist-misans-only.zip (3.54 MB)](https://github.com/Zephyruso/zashboard/releases/latest/download/dist-misans-only.zip) – Only with MiSans Font
-- [dist-pingfang-only.zip (3.25 MB)](https://github.com/Zephyruso/zashboard/releases/latest/download/dist-pingfang-only.zip) – Only with PingFang Font
-- [dist-sarasa-only.zip (3.67 MB)](https://github.com/Zephyruso/zashboard/releases/latest/download/dist-sarasa-only.zip) – Only with Sarasa Font
+- [dist.zip (7.81 MB)](https://github.com/86dvin/zashboard-rev/releases/latest/download/dist.zip) – Includes better font-loading experience.
+- [dist-no-fonts.zip (1.44 MB)](https://github.com/86dvin/zashboard-rev/releases/latest/download/dist-no-fonts.zip) – No fonts included, uses system fonts only.
+- [dist-cdn-fonts.zip (1.44 MB)](https://github.com/86dvin/zashboard-rev/releases/latest/download/dist-cdn-fonts.zip) – Fonts loaded from unpkg.com, If you have trouble connecting to unpkg.com, **you may experience slow page loading**.
+- [dist-firasans-only.zip (1.67 MB)](https://github.com/86dvin/zashboard-rev/releases/latest/download/dist-firasans-only.zip) – Only with FiraSans Font
+- [dist-misans-only.zip (3.54 MB)](https://github.com/86dvin/zashboard-rev/releases/latest/download/dist-misans-only.zip) – Only with MiSans Font
+- [dist-pingfang-only.zip (3.25 MB)](https://github.com/86dvin/zashboard-rev/releases/latest/download/dist-pingfang-only.zip) – Only with PingFang Font
+- [dist-sarasa-only.zip (3.67 MB)](https://github.com/86dvin/zashboard-rev/releases/latest/download/dist-sarasa-only.zip) – Only with Sarasa Font
 
 dev:
 
-- [gh-pages.zip (7.81 MB)](https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages.zip)
-- [gh-pages-no-fonts.zip (1.44 MB)](https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages-no-fonts.zip)
-- [gh-pages-cdn-fonts.zip (1.44 MB)](https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages-cdn-fonts.zip)
-- [gh-pages-firasans-only.zip (1.67 MB)](https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages-firasans-only.zip)
-- [gh-pages-misans-only.zip (3.54 MB)](https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages-misans-only.zip)
-- [gh-pages-pingfang-only.zip (3.25 MB)](https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages-pingfang-only.zip)
-- [gh-pages-sarasa-only.zip (3.67 MB)](https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages-sarasa-only.zip)
+- [gh-pages.zip (7.81 MB)](https://github.com/86dvin/zashboard-rev/archive/refs/heads/gh-pages.zip)
+- [gh-pages-no-fonts.zip (1.44 MB)](https://github.com/86dvin/zashboard-rev/archive/refs/heads/gh-pages-no-fonts.zip)
+- [gh-pages-cdn-fonts.zip (1.44 MB)](https://github.com/86dvin/zashboard-rev/archive/refs/heads/gh-pages-cdn-fonts.zip)
+- [gh-pages-firasans-only.zip (1.67 MB)](https://github.com/86dvin/zashboard-rev/archive/refs/heads/gh-pages-firasans-only.zip)
+- [gh-pages-misans-only.zip (3.54 MB)](https://github.com/86dvin/zashboard-rev/archive/refs/heads/gh-pages-misans-only.zip)
+- [gh-pages-pingfang-only.zip (3.25 MB)](https://github.com/86dvin/zashboard-rev/archive/refs/heads/gh-pages-pingfang-only.zip)
+- [gh-pages-sarasa-only.zip (3.67 MB)](https://github.com/86dvin/zashboard-rev/archive/refs/heads/gh-pages-sarasa-only.zip)
 
 ## **Docker Setup**
 
 To run zashboard via Docker, use the following command:
 
 ```
-docker run -d -p 80:80 ghcr.io/zephyruso/zashboard:latest
+docker run -d -p 80:80 ghcr.io/86dvin/zashboard-rev:latest
 ```
 
 ## Tips
@@ -109,7 +115,7 @@ For example, with this mihomo configuration on remote server `192.168.1.1`:
 
 ```yaml
 external-ui: ui
-external-ui-url: https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages.zip
+external-ui-url: https://github.com/86dvin/zashboard-rev/archive/refs/heads/gh-pages.zip
 external-controller: 0.0.0.0:9090
 secret: ''
 ```

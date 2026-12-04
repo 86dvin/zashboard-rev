@@ -52,6 +52,17 @@ jobs:
           pnpm i
           pnpm run build
 
+      # Only the branch served by GitHub Pages (the full 'all' variant) carries
+      # the custom domain. Set the repository variable CNAME_DOMAIN to your
+      # domain (Settings → Secrets and variables → Actions → Variables) and
+      # GitHub Pages will serve it once verified. Leave unset for the default
+      # https://<owner>.github.io/zashboard-rev/ address.
+      - name: Add custom domain CNAME
+        if: ${{ matrix.font.key == 'all' && vars.CNAME_DOMAIN != '' }}
+        env:
+          CNAME_DOMAIN: ${{ vars.CNAME_DOMAIN }}
+        run: echo "$CNAME_DOMAIN" > ./dist/CNAME
+
       - name: Deploy 🚀
         uses: peaceiris/actions-gh-pages@v4
         with:
@@ -124,7 +135,7 @@ jobs:
           platforms: linux/amd64,linux/arm64,linux/arm/v7
           push: true
           tags: |
-            ghcr.io/zephyruso/zashboard:latest
-            ghcr.io/zephyruso/zashboard:${{ needs.release-please.outputs.tag_name }}
+            ghcr.io/86dvin/zashboard-rev:latest
+            ghcr.io/86dvin/zashboard-rev:${{ needs.release-please.outputs.tag_name }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
